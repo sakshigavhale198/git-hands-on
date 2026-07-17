@@ -1,1 +1,1 @@
-# Git Lifecycle Training Documentation
+# Git Lifecycle Traning Documentation
